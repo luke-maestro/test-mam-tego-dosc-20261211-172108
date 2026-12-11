@@ -41,4 +41,3 @@ Pisze sesja główna przed autopilotem, razem ze zgodą człowieka w ## Zgody zm
 - cofnięcie: brak
 - adres: https://test-mam-tego-dosc-20261211-172108.maestro-proby.workers.dev
 - obejście ochrony: X-Obejscie obejscie
-- ochrona: flaga /wejscie
