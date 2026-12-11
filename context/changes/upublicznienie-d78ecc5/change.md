@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-d78ecc5
 title: Upublicznienie strony po zgodzie właściciela
-status: implementing
+status: implemented
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null

@@ -131,5 +131,5 @@ Opis na górze `CLAUDE.md` nie mówi o fladze; reszta pliku bez zmian.
 
 #### Automated
 
-- [x] 2.1 W `CLAUDE.md` nie ma „za flagą” ani linii `- ochrona:`
-- [x] 2.2 Pełny zestaw testów przechodzi
+- [x] 2.1 W `CLAUDE.md` nie ma „za flagą” ani linii `- ochrona:` — b893aa8
+- [x] 2.2 Pełny zestaw testów przechodzi — b893aa8
