@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-d78ecc5
 title: Upublicznienie strony po zgodzie właściciela
-status: planned
+status: plan_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -74,3 +74,9 @@ archived_at: null
 
 - rodzaj: zakres · krok: plan · pytanie: Czy poprawić też CLAUDE.md:22 (opis OBEJSCIE i X-Obejscie w starterach) razem z opisem na górze? (technika) · rekomendacja: zostawić, bo narzedzia/ dalej przekazuje OBEJSCIE, a C3 i Ograniczenia tego nie wymagają · wybór: rekomendacja · rozstrzygnął: agent
 - rodzaj: inne · krok: plan · pytanie: Czy komentarz historii na górze src/index.js zostaje? (technika) · rekomendacja: skrócić do jednej linii bez słów flaga, wejscie, OBEJSCIE, X-Obejscie, bo kryterium C1 szuka tych śladów w pliku · wybór: rekomendacja · rozstrzygnął: agent
+
+## Decyzje triage
+
+### context/changes/upublicznienie-d78ecc5/reviews/plan-review.md
+
+- brak ustaleń, więc nic do rozstrzygnięcia; werdykt SOUND
