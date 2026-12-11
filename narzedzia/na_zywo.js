@@ -21,7 +21,7 @@ try {
   const odpowiedz = await fetch(new URL("/", adres), { headers: naglowki });
   const tekst = await odpowiedz.text();
   dowod = `strona: HTTP ${odpowiedz.status}`;
-  wynik = odpowiedz.status === 200 && tekst.includes("Dziennik treningów")
+  wynik = odpowiedz.status === 200 && tekst.includes('id="treningi"') && tekst.includes("<li>")
     ? { wynik: "przeszło", powod: "strona odpowiada 200 z listą treningów" }
     : { wynik: "nie przeszło", powod: `strona odpowiada HTTP ${odpowiedz.status}` };
 } catch (blad) {
