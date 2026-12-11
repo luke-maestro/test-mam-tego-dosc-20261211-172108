@@ -64,4 +64,4 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Test Workera na GET / i zdrowie, sprawdzenie na żywo z listą
+- [x] 1.1 Test Workera na GET / i zdrowie, sprawdzenie na żywo z listą — 440969d
