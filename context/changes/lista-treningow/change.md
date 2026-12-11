@@ -1,7 +1,7 @@
 ---
 change_id: lista-treningow
 title: Lista treningów na stronie
-status: implemented
+status: impl_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -64,3 +64,9 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) sama strona bez testu odpowiedzi Workera — krok scenariusza wymaga testu; (b) lista w pliku danych — stała w kodzie wystarcza na pierwszą wersję
 - Najbliżej konfliktu: pierwsza publikacja za flagą, przechodzi, bo zmiana nie rusza ochrony ani `## Wdrożenie`.
 - Niezależny przegląd: brak konfliktów
+
+## Decyzje triage
+
+### context/changes/lista-treningow/reviews/impl-review.md
+
+- F1 — Powód „nie przeszło” nie mówi, że zabrakło listy (OBSERVATION, narzedzia/na_zywo.js:26): AUTO-SKIP (styl): Wynik „nie przeszło” jest poprawny i różni się tylko tekst diagnostyczny w `powod`, bez wpływu na kryteria C1–C3. To opis, a nie błąd przy normalnym używaniu, więc poprawka nie jest potrzebna.
