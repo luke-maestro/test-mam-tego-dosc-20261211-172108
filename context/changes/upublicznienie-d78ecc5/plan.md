@@ -124,8 +124,8 @@ Opis na górze `CLAUDE.md` nie mówi o fladze; reszta pliku bez zmian.
 
 #### Automated
 
-- [ ] 1.1 Przypadki tej fazy przechodzą i wszystkie trzy się uruchomiły
-- [ ] 1.2 W `src/index.js` nie ma śladów flagi
+- [x] 1.1 Przypadki tej fazy przechodzą i wszystkie trzy się uruchomiły
+- [x] 1.2 W `src/index.js` nie ma śladów flagi
 
 ### Phase 2: Opis w CLAUDE.md i pełny zestaw
 
