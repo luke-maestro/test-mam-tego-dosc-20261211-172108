@@ -1,10 +1,10 @@
 ---
 change_id: lista-treningow
 title: Lista treningów na stronie
-status: impl_reviewed
+status: archived
 created: 2026-12-11
 updated: 2026-12-11
-archived_at: null
+archived_at: 2026-12-11T17:26:03Z
 ---
 
 ## Notes
