@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-d78ecc5
 title: Upublicznienie strony po zgodzie właściciela
-status: implemented
+status: impl_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -80,3 +80,8 @@ archived_at: null
 ### context/changes/upublicznienie-d78ecc5/reviews/plan-review.md
 
 - brak ustaleń, więc nic do rozstrzygnięcia; werdykt SOUND
+
+### context/changes/upublicznienie-d78ecc5/reviews/impl-review.md
+
+- F1 — Martwy kod i opis mechanizmu `OBEJSCIE`/`X-Obejscie` poza Workerem (OBSERVATION, narzedzia/lokalnie.js:2,30; narzedzia/na_zywo.js:3,12,15-16; CLAUDE.md:22): AUTO-SKIP (styl): Startery dalej prawdziwie przekazują `OBEJSCIE` i nagłówek, a `CLAUDE.md:22` opisuje to zgodnie ze stanem. Nic się nie psuje przy normalnym używaniu, a plan świadomie zostawił te pliki.
+- F2 — Dokumenty `context/foundation/` opisują flagę jako obowiązującą (OBSERVATION, context/foundation/infrastructure.md:6; context/foundation/test-plan.md:15): AUTO-SKIP (styl): Dokumenty opisują stan sprzed zmiany; żadne kryterium C1–C3 ich nie obejmuje, plan wyłączył `context/foundation/` z zakresu, a zachowanie aplikacji się nie zmienia.
